@@ -1,0 +1,6 @@
+Para que as imagens apareçam na página Documentos Oficiais, coloque aqui os arquivos originais com estes nomes exatos:
+
+comprovante-cnpj.png
+certidao-banco-central.png
+
+As imagens originais não estavam entre os arquivos enviados para correção. Não foram recriadas nem substituídas por imagens falsas.
